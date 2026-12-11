@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Invitación · Llegada de Anissa</title>
+<meta name="claude:search" content="Invitación digital con temática de hadas para celebrar la llegada de Anissa el 16 de enero de 2027 a las 3:00 pm. Tiene mariposas animadas, colores rosa, lila y verde pastel, y botones a la ubicación del salón y a la mesa de regalos. Similar a una invitación de baby shower.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#f8c8dc; --lilac:#d9c3f0; --mint:#c4ead6;
+  --bg1:#fde4ef; --bg2:#e8dcf8; --bg3:#d8f3e6;
+  --card:rgba(255,255,255,.72); --text:#6b4a7a; --accent:#c0679a;
+  --shadow:rgba(192,103,154,.25);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg1:#3b2646; --bg2:#2d2a52; --bg3:#234438;
+    --card:rgba(40,28,52,.72); --text:#f1dff7; --accent:#f3a6cb; --shadow:rgba(0,0,0,.4);
+  }
+}
+:root[data-theme="dark"]{
+  --bg1:#3b2646; --bg2:#2d2a52; --bg3:#234438;
+  --card:rgba(40,28,52,.72); --text:#f1dff7; --accent:#f3a6cb; --shadow:rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+  padding:28px 16px; overflow-x:hidden;
+  font-family:"Quicksand",system-ui,sans-serif; color:var(--text);
+  background:linear-gradient(135deg,var(--bg1),var(--bg2) 50%,var(--bg3));
+  background-attachment:fixed;
+}
+.sparkles{position:fixed;inset:0;pointer-events:none;z-index:0}
+.sparkles i{
+  position:absolute;width:6px;height:6px;border-radius:50%;
+  background:#fff;box-shadow:0 0 10px 3px rgba(255,255,255,.9);
+  animation:twinkle 3.5s ease-in-out infinite;
+}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+
+.card{
+  position:relative; z-index:2; width:100%; max-width:430px; text-align:center;
+  background:var(--card); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  border-radius:36px 36px 120px 120px / 36px 36px 60px 60px;
+  padding:44px 28px 52px;
+  border:2px solid rgba(255,255,255,.7);
+  box-shadow:0 18px 50px var(--shadow), inset 0 0 40px rgba(217,195,240,.35);
+  animation:rise 1.2s ease both;
+}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.card::before,.card::after{
+  content:"";position:absolute;width:90px;height:90px;border-radius:50%;z-index:-1;filter:blur(2px);
+}
+.card::before{top:-26px;left:-22px;background:radial-gradient(circle,var(--pink),transparent 70%)}
+.card::after{bottom:30px;right:-26px;background:radial-gradient(circle,var(--mint),transparent 70%)}
+
+.flower{font-size:30px;letter-spacing:8px;margin-bottom:6px;animation:sway 4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+
+.kicker{font-size:13px;letter-spacing:4px;text-transform:uppercase;margin:0 0 4px}
+h1{
+  font-family:"Great Vibes","Brush Script MT",cursive; font-weight:400;
+  font-size:clamp(44px,13vw,60px); line-height:1.05; margin:0 0 14px; color:var(--accent);
+  text-shadow:0 2px 12px rgba(248,200,220,.8);
+}
+.lead{font-size:16px;line-height:1.6;margin:0 auto 6px;max-width:300px}
+.name{
+  font-family:"Pacifico","Brush Script MT",cursive;
+  font-size:clamp(46px,14vw,66px); line-height:1.25; margin:4px 0 16px;
+  background:linear-gradient(90deg,#e58bb8,#a98be0,#7cc9a6);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.divider{height:2px;width:70%;margin:0 auto 18px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.6}
+.when{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.pill{
+  padding:12px 18px;border-radius:22px;font-weight:600;
+  background:linear-gradient(135deg,rgba(248,200,220,.75),rgba(217,195,240,.75));
+}
+.pill small{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:400;opacity:.8}
+.pill span{font-size:17px}
+.btns{display:flex;flex-direction:column;gap:12px;align-items:center}
+.btn{
+  display:block;width:100%;max-width:300px;padding:14px 20px;border-radius:30px;
+  text-decoration:none;font-weight:600;font-size:16px;color:#5b3b6b;
+  border:2px solid rgba(255,255,255,.9);
+  box-shadow:0 8px 18px var(--shadow);
+  transition:transform .25s, box-shadow .25s;
+}
+.btn.map{background:linear-gradient(135deg,#f8c8dc,#e3c9f5)}
+.btn.gift{background:linear-gradient(135deg,#d9c3f0,#c4ead6)}
+.btn:hover,.btn:focus-visible{transform:translateY(-3px) scale(1.03);box-shadow:0 12px 24px var(--shadow);outline:none}
+
+.count-title{font-size:13px;letter-spacing:3px;text-transform:uppercase;margin:0 0 10px}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:330px;margin:0 auto 28px}
+.count div{
+  padding:10px 4px;border-radius:18px;
+  background:linear-gradient(160deg,rgba(196,234,214,.8),rgba(217,195,240,.8));
+  border:1.5px solid rgba(255,255,255,.85);
+}
+.count b{display:block;font-size:26px;line-height:1.1;color:var(--accent)}
+.count small{font-size:10px;letter-spacing:1.5px;text-transform:uppercase}
+.today{font-family:"Pacifico",cursive;font-size:22px;color:var(--accent);margin:0 0 28px}
+.thanks{margin-top:30px;padding-top:22px;border-top:2px dotted var(--accent)}
+.thanks p{font-size:15px;line-height:1.7;margin:0 auto 8px;max-width:310px}
+.thanks .sign{
+  font-family:"Great Vibes","Brush Script MT",cursive;
+  font-size:clamp(30px,9vw,38px);line-height:1.2;color:var(--accent);margin:6px 0 0
+}
+
+/* Mariposas */
+.butterfly{position:fixed;z-index:3;pointer-events:none;left:-80px;top:0;will-change:transform}
+.butterfly svg{width:100%;height:100%;overflow:visible}
+.wing{transform-box:fill-box;animation:flap .45s ease-in-out infinite alternate}
+.wing.l{transform-origin:100% 50%}
+.wing.r{transform-origin:0% 50%}
+@keyframes flap{from{transform:scaleX(1)}to{transform:scaleX(.25)}}
+@keyframes fly{
+  0%{transform:translate(-10vw,var(--y0)) rotate(8deg)}
+  25%{transform:translate(25vw,calc(var(--y0) - 14vh)) rotate(-10deg)}
+  50%{transform:translate(55vw,calc(var(--y0) + 8vh)) rotate(10deg)}
+  75%{transform:translate(85vw,calc(var(--y0) - 12vh)) rotate(-8deg)}
+  100%{transform:translate(115vw,var(--y0)) rotate(6deg)}
+}
+@media (prefers-reduced-motion: reduce){
+  .butterfly,.sparkles i,.flower,.wing{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+<main class="card">
+  <div class="flower" aria-hidden="true">🌸 💮 🌸</div>
+  <h1>El amor se multiplica</h1>
+  <p class="lead">Te invitamos a celebrar con nosotros la llegada de</p>
+  <div class="name">Anissa</div>
+  <div class="divider"></div>
+
+  <div class="when">
+    <div class="pill"><small>Fecha</small><span>16 de enero 2027</span></div>
+    <div class="pill"><small>Hora</small><span>3:00 pm</span></div>
+  </div>
+
+  <p class="count-title">Faltan</p>
+  <div class="count" id="count" aria-live="off">
+    <div><b id="cd-d">0</b><small>Días</small></div>
+    <div><b id="cd-h">0</b><small>Horas</small></div>
+    <div><b id="cd-m">0</b><small>Min</small></div>
+    <div><b id="cd-s">0</b><small>Seg</small></div>
+  </div>
+
+  <div class="btns">
+    <a class="btn map" href="https://maps.app.goo.gl/ZKorCyEaQCKkbE1u8?g_st=iw" target="_blank" rel="noopener">📍 Ver ubicación del salón</a>
+    <a class="btn gift" href="https://mesaderegalos.liverpool.com.mx/gestiondeeventos/listaderegalos/60014663" target="_blank" rel="noopener">🎁 Mesa de regalos</a>
+  </div>
+
+  <section class="thanks">
+    <p>Gracias de corazón por acompañarnos en este momento tan especial. Su cariño, sus oraciones y su presencia hacen que la llegada de Anissa sea aún más mágica.</p>
+    <p>Con todo nuestro amor,</p>
+    <div class="sign">Miriam y Leonardo</div>
+  </section>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="bf" viewBox="0 0 100 70">
+      <g class="wing l"><path d="M50 35C40 5 8 0 4 20c-3 14 20 18 46 15z"/><path d="M50 36C38 62 14 70 10 54c-2-10 14-18 40-18z" opacity=".85"/></g>
+      <g class="wing r"><path d="M50 35C60 5 92 0 96 20c3 14-20 18-46 15z"/><path d="M50 36C62 62 86 70 90 54c2-10-14-18-40-18z" opacity=".85"/></g>
+      <rect x="48.5" y="22" width="3" height="28" rx="1.5" fill="#8a6a9a"/>
+    </symbol>
+  </defs>
+</svg>
+
+<script>
+(function(){
+  // Destellos
+  var sp = document.getElementById('sparkles');
+  for (var i = 0; i < 28; i++) {
+    var s = document.createElement('i');
+    s.style.left = Math.random()*100 + '%';
+    s.style.top = Math.random()*100 + '%';
+    s.style.animationDelay = (Math.random()*3.5) + 's';
+    s.style.animationDuration = (2.5 + Math.random()*3) + 's';
+    sp.appendChild(s);
+  }
+  // Cuenta regresiva
+  var target = new Date(2027, 0, 16, 15, 0, 0).getTime();
+  var box = document.getElementById('count');
+  function tick(){
+    var diff = target - Date.now();
+    if (diff <= 0) {
+      box.outerHTML = '<p class="today">¡Hoy es el gran día! 🦋</p>';
+      clearInterval(timer);
+      return;
+    }
+    var d = Math.floor(diff/86400000),
+        h = Math.floor(diff%86400000/3600000),
+        m = Math.floor(diff%3600000/60000),
+        s = Math.floor(diff%60000/1000);
+    document.getElementById('cd-d').textContent = d;
+    document.getElementById('cd-h').textContent = h;
+    document.getElementById('cd-m').textContent = m;
+    document.getElementById('cd-s').textContent = s;
+  }
+  var timer = setInterval(tick, 1000);
+  tick();
+  // Mariposas
+  var colors = ['#f4a6c8','#c9a8ee','#9fdcbf','#f8c8dc','#b79be6','#bfe9d2'];
+  for (var j = 0; j < 7; j++) {
+    var b = document.createElement('div');
+    b.className = 'butterfly';
+    var size = 34 + Math.random()*34;
+    b.style.width = size + 'px';
+    b.style.height = size*0.7 + 'px';
+    b.style.setProperty('--y0', (10 + Math.random()*70) + 'vh');
+    b.style.animation = 'fly ' + (16 + Math.random()*14) + 's linear ' + (-Math.random()*20) + 's infinite';
+    b.innerHTML = '<svg viewBox="0 0 100 70" fill="' + colors[j % colors.length] + '" stroke="#fff" stroke-width="1.5"><use href="#bf"/></svg>';
+    var w = b.querySelectorAll('.wing');
+    document.body.appendChild(b);
+  }
+})();
+</script>
+</body>
+</html>
